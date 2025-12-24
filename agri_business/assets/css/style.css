@@ -1,0 +1,169 @@
+/* ------------------------
+   GLOBAL
+-------------------------*/
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f5f7fa;
+    margin: 0;
+    padding: 0;
+    color: #333;
+}
+
+a {
+    text-decoration: none;
+    color: #2e7d32;
+}
+
+h1, h2, h3 {
+    color: #1b5e20;
+}
+
+/* ------------------------
+   HEADER
+-------------------------*/
+header {
+    background: #2e7d32;
+    color: #fff;
+    padding: 15px 30px;
+}
+
+header img {
+    height: 50px;
+    vertical-align: middle;
+}
+
+header span {
+    font-size: 22px;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+/* ------------------------
+   HERO SECTION
+-------------------------*/
+.hero {
+    background: url("../images/hero_farm.jpg") center/cover no-repeat;
+    height: 550px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #fff;
+    text-align: center;
+}
+
+.hero h1 {
+    background: rgba(0,0,0,0.5);
+    padding: 15px 25px;
+    border-radius: 6px;
+}
+
+/* ------------------------
+   CONTAINER
+-------------------------*/
+.container {
+    width: 90%;
+    max-width: 1100px;
+    margin: 30px auto;
+    background: #fff;
+    padding: 25px;
+    border-radius: 6px;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+/* ------------------------
+   BUTTONS
+-------------------------*/
+button, .btn {
+    background: #2e7d32;
+    color: white;
+    padding: 10px 18px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+button:hover, .btn:hover {
+    background: #1b5e20;
+}
+
+/* ------------------------
+   FORMS
+-------------------------*/
+form input, form textarea, form select {
+    width: 100%;
+    padding: 10px;
+    margin: 8px 0;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+form textarea {
+    resize: vertical;
+}
+
+/* ------------------------
+   TABLES
+-------------------------*/
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+table th {
+    background: #e8f5e9;
+    color: #1b5e20;
+}
+
+table th, table td {
+    padding: 10px;
+    border: 1px solid #ccc;
+    text-align: left;
+}
+
+/* ------------------------
+   STATUS LABELS
+-------------------------*/
+.status-verified {
+    color: green;
+    font-weight: bold;
+}
+
+.status-pending {
+    color: orange;
+    font-weight: bold;
+}
+
+.status-rejected {
+    color: red;
+    font-weight: bold;
+}
+
+/* ------------------------
+   DASHBOARD CARDS
+-------------------------*/
+.cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 220px;
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 6px;
+    text-align: center;
+}
+
+/* ------------------------
+   FOOTER
+-------------------------*/
+footer {
+    background: #2e7d32;
+    color: #fff;
+    text-align: center;
+    padding: 10px;
+    margin-top: 40px;
+}
